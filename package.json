@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "name": "assignmentfour",
+  "version": "1.0.0",
+  "description": "",
+  "main": "AllQuestions.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "node --watch  AllQuestions.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
